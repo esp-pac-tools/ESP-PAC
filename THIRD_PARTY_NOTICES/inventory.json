@@ -1,0 +1,114 @@
+[
+  {
+    "name": "cffi",
+    "version": "2.1.1",
+    "group": "pacburn",
+    "license_expression": "MIT-0",
+    "license_files": 1
+  },
+  {
+    "name": "click",
+    "version": "8.5.1",
+    "group": "pacburn",
+    "license_expression": "BSD-3-Clause",
+    "license_files": 1
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "group": "pacburn",
+    "license_expression": null,
+    "license_files": 1
+  },
+  {
+    "name": "cryptography",
+    "version": "51.0.1",
+    "group": "pacburn",
+    "license_expression": "Apache-2.0 OR BSD-3-Clause",
+    "license_files": 3
+  },
+  {
+    "name": "esp-pylib",
+    "version": "1.2.1",
+    "group": "pacburn",
+    "license_expression": "Apache-2.0",
+    "license_files": 1
+  },
+  {
+    "name": "esptool",
+    "version": "5.7.0",
+    "group": "pacburn",
+    "license_expression": "GPL-2.0-or-later",
+    "license_files": 5
+  },
+  {
+    "name": "intelhex",
+    "version": "2.3.0",
+    "group": "pacburn",
+    "license_expression": null,
+    "license_files": 2
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "4.4.0",
+    "group": "pacburn",
+    "license_expression": null,
+    "license_files": 2
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "group": "pacburn",
+    "license_expression": null,
+    "license_files": 1
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "group": "pacburn",
+    "license_expression": "BSD-2-Clause",
+    "license_files": 2
+  },
+  {
+    "name": "pyinstaller",
+    "version": "6.22.3",
+    "group": "common",
+    "license_expression": null,
+    "license_files": 1
+  },
+  {
+    "name": "pyinstaller-hooks-contrib",
+    "version": "2026.10",
+    "group": "common",
+    "license_expression": null,
+    "license_files": 1
+  },
+  {
+    "name": "pyserial",
+    "version": "3.5",
+    "group": "pacburn",
+    "license_expression": null,
+    "license_files": 0
+  },
+  {
+    "name": "rich",
+    "version": "15.0.0",
+    "group": "pacburn",
+    "license_expression": null,
+    "license_files": 1
+  },
+  {
+    "name": "rich-click",
+    "version": "1.9.9",
+    "group": "pacburn",
+    "license_expression": null,
+    "license_files": 1
+  },
+  {
+    "name": "websockets",
+    "version": "17.4",
+    "group": "pacburn",
+    "license_expression": "BSD-3-Clause",
+    "license_files": 1
+  }
+]

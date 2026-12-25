@@ -1,0 +1,15 @@
+# Shared Windows EXE build environment: ESP PAC 1.0.0.
+# Keep requirements-evaluated.txt next to this file.
+# Pin direct dependencies and constrain transitive dependencies to evaluated versions.
+-c requirements-evaluated.txt
+
+# Build tools and esptool dependency (cryptography)
+cryptography==51.0.1
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.10
+pefile==2024.8.26
+setuptools==84.2.1
+
+# PACBURN only
+esptool==5.7.0
+pyserial==3.5

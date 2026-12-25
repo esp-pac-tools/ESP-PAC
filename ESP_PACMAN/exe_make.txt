@@ -1,0 +1,6 @@
+Windows x64 / CPython 3.15.2
+See ../BUILD.md for environment setup.
+
+python -m PyInstaller --clean --noconfirm esp_pacman.spec
+
+Copy languages/ next to the EXE.

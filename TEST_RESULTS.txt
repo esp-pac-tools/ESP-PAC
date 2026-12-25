@@ -1,0 +1,20 @@
+1.0.0 / 2026-12-24 / Linux Python 3.12.16 (Tk display unavailable)
+PACMAN: 36 tests, 35 successful, 1 skipped (real GUI).
+PACBURN: 44 tests, 44 successful.
+All regression suites exited with status 0.
+RC1 device writing was previously reported successful. The 1.0.0 build
+changes version metadata, not packaging or flashing logic.
+
+2026-12-24 / Windows / developer-reported 1.0.0 final evaluation
+A new virtual environment was created and requirements-build.txt installed.
+Both EXEs were built and used successfully.
+
+Target        Package creation   Flash writing    Firmware operation
+ESP-IDF       PASS               PASS             Not checked in this run
+Arduino       PASS               PASS             PASS (Blink LED)
+MicroPython   PASS               PASS             Not checked in this run
+
+Earlier development versions had working hardware demonstrations for all
+three targets. This does not replace final hardware evaluation of the
+other two targets. Windows binary inventory, clean-PC/USB verification
+of the final EXEs and binary redistribution review remain separate checks.
